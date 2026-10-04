@@ -1,32 +1,42 @@
-# Dijkstra's Algorithm — India Road Network
+# AQI - Finding AQI
 
 ## Objective
 
-The objective of this part of the assignment is to implement Dijkstra's algorithm on a road network containing cities in India and the distances between them.
-
-The cities are represented as nodes in a graph, while the road distances are represented as edge weights.
+The objective of this part of the assignment is to implement AQI's algorithm by taking a few atmospheric parameters as input and testing it on a chosen city.
 
 ## Dataset
 
-The road-distance data is stored in `india_road_distances.csv`.
+The air-quality data is stored in `aqi_data.csv`.
 
-The dataset contains Indian cities, their connected cities, and the corresponding road distances in kilometres.
+The dataset contains atmospheric parameters such as PM2.5, PM10, CO, NO2, SO2, and O3 for different cities.
 
-The dataset was obtained from an open-source dataset and is included in this project for implementing the search algorithm.
+The dataset is used for calculating the Air Quality Index (AQI) for the selected city.
 
 ## Implementation
 
 The program performs the following steps:
 
-1. Reads the city and road-distance information from the CSV file.
-2. Creates a weighted graph using the cities and their connections.
-3. Uses Dijkstra's algorithm to calculate the shortest distances.
-4. Stores the previous city for each shortest path.
-5. Reconstructs and displays the shortest path between the starting city and every reachable city.
+1. Reads the atmospheric parameter values from the dataset.
+2. Takes the required pollutant parameters as input.
+3. Calculates the AQI sub-index for each pollutant.
+4. Determines the overall AQI value.
+5. Classifies the AQI into the corresponding air-quality category.
+6. Displays the AQI value and category for the chosen city.
+
+## AQI Categories
+
+| AQI Range | Category |
+|---|---|
+| 0–50 | Good |
+| 51–100 | Satisfactory |
+| 101–200 | Moderately Polluted |
+| 201–300 | Poor |
+| 301–400 | Very Poor |
+| 401–500 | Severe |
 
 ## Running the Program
 
 From the project root directory, run:
 
 ```bash
-python dijkstra_india/dijkstra.py
+python src/aqi.py
