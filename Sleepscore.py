@@ -1,69 +1,96 @@
 import pandas as pd
 
-# 1.Loading the dataset
-df = pd.read_csv('Sleep_Efficiency.csv')
-print("Original data")
-print(df.head(3))
+# Load the Sleep Efficiency dataset
+df = pd.read_csv("Sleep_Efficiency.csv")
 
-
-# Calculating duaration score
-# Sleep Duration of 7 to 9 hours is good
-# every deviation is penalised by decreasing 25 points for every hour of deviation
-
-def score_duration(hours):
-    if hours >= 7 and hours <= 9:
+# ---------------------------------------------------------
+# 1. SLEEP DURATION SCORE
+# 7 to 9 hours is considered the ideal range.
+# If sleep is outside this range, the score decreases
+# by 20 points for every hour away from the ideal range.
+# ---------------------------------------------------------
+def duration_score(hours):
+    if 7 <= hours <= 9:
         return 100
+    elif hours < 7:
+        return max(0, 100 - (7 - hours) * 20)
     else:
-        if hours < 7 or hours > 9:
-            d = min(abs(hours - 7), abs(hours - 9))
-        else:
-            return 0
-        return max(0, 100 - (d * 25))
-    
-# score efficiency
-# converts decimal efficiency to percentage
-# scales the percentage against target of 85% capping max score at 100 and min at 0
+        return max(0, 100 - (hours - 9) * 20)
 
-def score_efficiency(eff):
-    p = eff * 100
-    return min(100, max(0, (p/85)*100))
 
-# no of awakeings
-# if missing value, then default value is filled with 70(middle score)
-# penality of 15 points for every awakening
+# ---------------------------------------------------------
+# 2. SLEEP EFFICIENCY SCORE
+# Sleep efficiency is stored as a decimal.
+# Example: 0.85 means 85% efficiency.
+# Multiplying by 100 converts it into a score out of 100.
+# ---------------------------------------------------------
+def efficiency_score(efficiency):
+    if pd.isna(efficiency):
+        return 70
+    return efficiency * 100
 
-def score_awakenings(awakenings):
+
+# ---------------------------------------------------------
+# 3. AWAKENING SCORE
+# More awakenings mean lower sleep quality.
+# 15 points are deducted for every awakening.
+# Missing values are given a neutral score of 70.
+# ---------------------------------------------------------
+def awakening_score(awakenings):
     if pd.isna(awakenings):
         return 70
-    return max(0, 100 - (awakenings * 15))
+    return max(0, 100 - awakenings * 15)
 
-# these functions are applied to every single row in the dataset
 
-df['duration_score'] = df['Sleep duration'].apply(score_duration)
-df['efficiency_score'] = df['Sleep efficiency'].apply(score_efficiency)
-df['interruption_score'] = df['Awakenings'].apply(score_awakenings)
+# Apply the scoring functions to every row
+df["Duration Score"] = df["Sleep duration"].apply(duration_score)
+df["Efficiency Score"] = df["Sleep efficiency"].apply(efficiency_score)
+df["Awakening Score"] = df["Awakenings"].apply(awakening_score)
 
-# SLEEP SCORE CALCULATION
 
-df['Sleep_Score'] = (0.40 * df['duration_score'] +  0.40 * df['efficiency_score'] + 0.20 * df['interruption_score'])
+# ---------------------------------------------------------
+# 4. FINAL SLEEP SCORE
+# Duration and efficiency have the highest importance.
+# The three scores are combined using weighted average:
+#
+# 40% Duration + 40% Efficiency + 20% Awakenings
+# ---------------------------------------------------------
+df["Sleep Score"] = (
+    0.40 * df["Duration Score"] +
+    0.40 * df["Efficiency Score"] +
+    0.20 * df["Awakening Score"]
+)
 
-# MENTAL HEALTH ESTIMATION
-# Estimate mental health based on the final score
 
-def estimate_mental_health(score):
+# ---------------------------------------------------------
+# 5. SLEEP QUALITY
+# Convert the numerical Sleep Score into an easy-to-read
+# category.
+# ---------------------------------------------------------
+def sleep_quality(score):
     if score >= 85:
-        return "Good and Low Stress"
+        return "Excellent"
     elif score >= 70:
-        return "Moderate Risk and Fatigue"
+        return "Good"
+    elif score >= 50:
+        return "Fair"
     else:
-        return "High Risk and Poor Mental Health"
+        return "Poor"
 
-df['Estimated_Mental_Health'] = df['Sleep_Score'].apply(estimate_mental_health)
 
-# Print the first few rows to see your new scores right in the terminal
-print("\nProcessed Data")
-print(df[['ID', 'Sleep duration', 'Sleep efficiency', 'Awakenings', 'Sleep_Score', 'Estimated_Mental_Health']].head(10))
+df["Sleep Quality"] = df["Sleep Score"].apply(sleep_quality)
 
-# Save the final results to a new CSV file
-df.to_csv('sleep_score_output.csv', index=False)
-print("\nSuccess! Results saved to 'sleep_score_output.csv'.")
+
+# Display the results
+print("\nSleep Score Results")
+print(df[
+    ["ID", "Sleep duration", "Sleep efficiency",
+     "Awakenings", "Sleep Score", "Sleep Quality"]
+].head(10))
+
+
+# Save the processed dataset
+df.to_csv("sleep_score_output.csv", index=False)
+
+print("\nSleep Score calculated successfully!")
+print("Results saved to sleep_score_output.csv")
