@@ -1,1 +1,18 @@
 
+Board: XX.OO.... Turn: X
+minimax (2, 100, 157)
+alpha_beta (2, 100, 36)
+heuristic_alpha_beta (2, 100, 22)
+mcts (2, 1.0, 3000)
+
+Board: OO.X...X. Turn: X
+minimax (2, 100, 206)
+alpha_beta (2, 100, 52)
+heuristic_alpha_beta (2, 9, 23)
+mcts (2, 0.9704499664204164, 3000)
+
+Board: ......... Turn: X
+minimax (0, 0, 549946)
+alpha_beta (0, 0, 18297)
+heuristic_alpha_beta (4, 7, 167)
+mcts (4, 0.5039426523297491, 3000)
