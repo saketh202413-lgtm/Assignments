@@ -1,0 +1,10 @@
+test_block (test_search.Tests.test_block) ... ok
+test_draw_and_pruning (test_search.Tests.test_draw_and_pruning) ... ok
+test_heuristic_full_depth (test_search.Tests.test_heuristic_full_depth) ... ok
+test_terminal (test_search.Tests.test_terminal) ... ok
+test_win (test_search.Tests.test_win) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.170s
+
+OK
