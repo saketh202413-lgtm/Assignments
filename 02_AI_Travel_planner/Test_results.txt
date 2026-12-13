@@ -1,0 +1,9 @@
+test_budget_and_preferences (test_planner.Tests.test_budget_and_preferences) ... ok
+test_empty (test_planner.Tests.test_empty) ... ok
+test_kb_parsing (test_planner.Tests.test_kb_parsing) ... ok
+test_low_budget (test_planner.Tests.test_low_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
