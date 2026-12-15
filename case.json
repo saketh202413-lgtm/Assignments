@@ -1,0 +1,41 @@
+[
+  {
+    "id": "O1",
+    "kind": "Statement",
+    "source": "Interview01",
+    "witness": "WitnessA",
+    "location": "LocationX",
+    "object": "VehicleV",
+    "time": "10:00",
+    "status": "unverified"
+  },
+  {
+    "id": "O2",
+    "kind": "Statement",
+    "source": "Interview02",
+    "witness": "WitnessB",
+    "location": "LocationX",
+    "object": "VehicleV",
+    "time": "10:25",
+    "status": "disputed"
+  },
+  {
+    "id": "O3",
+    "kind": "EvidenceItem",
+    "source": "Camera03",
+    "location": "LocationX",
+    "object": "VehicleUnknown",
+    "time": "10:10",
+    "status": "unverified"
+  },
+  {
+    "id": "O4",
+    "kind": "Statement",
+    "source": null,
+    "witness": "WitnessC",
+    "location": "LocationY",
+    "object": "VehicleUnknown",
+    "time": null,
+    "status": "unverified"
+  }
+]
