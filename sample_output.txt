@@ -1,0 +1,16 @@
+FICTIONAL CASE — reported claims, not established facts
+Triples: 172
+Query: PREFIX c: <https://example.org/case#>
+SELECT ?obs ?record ?source ?time WHERE { ?obs c:observedAt ?location . ?record c:reportsObservation ?obs . OPTIONAL { ?record c:derivedFrom ?source } OPTIONAL { ?obs c:reportedTime ?time } } ORDER BY ?obs
+O1 | Record_O1 | Interview01 | 10:00
+O2 | Record_O2 | Interview02 | 10:25
+O3 | Record_O3 | Camera03 | 10:10
+Review flags:
+O4: missing source
+O4: missing time
+O1 / O2: differing reported times; verify whether observations concern the same event
+Illustrative CPT A: {(True, True): 0.95, (True, False): 0.75, (False, True): 0.65, (False, False): 0.4} 
+Illustrative CPT Y: {(True, True): 0.95, (True, False): 0.55, (False, True): 0.05, (False, False): 0.45}
+P(vehicle present | positive report), illustrative only: 0.8808
+Sensitivity: [(0.2, 0.8052), (0.5, 0.843), (0.8, 0.8808)]
+No guilt, identity, or enforcement inference. Human review required.
