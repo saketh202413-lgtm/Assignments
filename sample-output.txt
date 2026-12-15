@@ -1,0 +1,7 @@
+DEMO CITY: synthetic estimates, not live travel advice
+Day 1
+  09:22-10:37 ParkD INR 94 score=0.829; nature -> Park -> Park; access=supported; rules=[('C0-D0', 0.6, 0.9), ('C0-D1', 0.4, 0.72), ('C1-D0', 0.2, 0.65), ('C1-D1', 0.2, 0.47000000000000003)]
+  11:09-12:09 MonumentC INR 124 score=0.787; heritage -> Monument -> CulturalAttraction; access=supported; rules=[('C0-D0', 0.19999999999999996, 0.9), ('C0-D1', 0.6799999999999999, 0.72), ('C1-D0', 0.19999999999999996, 0.65), ('C1-D1', 0.32, 0.47000000000000003)]
+  14:00-15:30 GardenE INR 132 score=0.769; nature -> Park -> Park; access=unsupported; rules=[('C0-D1', 0.6, 0.72), ('C1-D1', 0.4, 0.47000000000000003)]
+Total INR 350 
+Excluded: {'MuseumG': 'missing essential information', 'MuseumA': 'time/opening hours', 'GalleryH': 'time/opening hours', 'FortB': 'time/opening hours'}
