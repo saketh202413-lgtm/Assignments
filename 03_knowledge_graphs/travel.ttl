@@ -1,0 +1,18 @@
+@prefix ex: <https://example.org/travel/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Charminar a ex:Attraction,
+        ex:Monument ;
+    rdfs:label "Charminar" ;
+    ex:locatedIn ex:Hyderabad .
+
+ex:SalarJungMuseum a ex:Attraction,
+        ex:Museum ;
+    rdfs:label "Salar Jung Museum" ;
+    ex:locatedIn ex:Hyderabad .
+
+ex:Monument rdfs:subClassOf ex:Attraction .
+
+ex:Museum rdfs:subClassOf ex:Attraction .
+
+ex:Hyderabad a ex:City .
