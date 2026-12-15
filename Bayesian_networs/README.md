@@ -1,0 +1,2 @@
+# Essentials of AI — Assignment
+Four independent Python tasks, each with documentation, source and tests. Python 3.10+ recommended. Install dependencies with `python -m pip install -r requirements.txt`. Enter each numbered folder and run `python -m unittest -v`; see its README for demonstrations. Live Wikidata access requires internet. Recorded tests were run offline; pgmpy was unavailable and its optional test was skipped. No live travel results are claimed. Tool comparisons are documentation-based; only RDFLib was executed for the knowledge graph task
