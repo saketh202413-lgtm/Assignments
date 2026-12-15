@@ -1,0 +1,10 @@
+test_conflict (test_main.Tests.test_conflict) ... ok
+test_missing (test_main.Tests.test_missing) ... ok
+test_relationship (test_main.Tests.test_relationship) ... ok
+test_shared_location (test_main.Tests.test_shared_location) ... ok
+test_uncertainty (test_main.Tests.test_uncertainty) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.218s
+
+OK
