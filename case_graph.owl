@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ns1="https://example.org/case#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O4_0">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O4"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#observedAt"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#LocationY"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#WitnessC">
+    <rdf:type rdf:resource="https://example.org/case#Witness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Record_O1">
+    <rdf:type rdf:resource="https://example.org/case#Statement"/>
+    <ns1:reportsObservation rdf:resource="https://example.org/case#O1"/>
+    <ns1:rawContent>{"id": "O1", "kind": "Statement", "location": "LocationX", "object": "VehicleV", "source": "Interview01", "status": "unverified", "time": "10:00", "witness": "WitnessA"}</ns1:rawContent>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview01"/>
+    <ns1:providedBy rdf:resource="https://example.org/case#WitnessA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Object">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O3_1">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O3"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#refersTo"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#VehicleUnknown"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Camera03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#reportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#contains">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O2_1">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O2"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#refersTo"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#VehicleV"/>
+    <ns1:verificationStatus>disputed</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Witness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/case#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Record_O2">
+    <rdf:type rdf:resource="https://example.org/case#Statement"/>
+    <ns1:reportsObservation rdf:resource="https://example.org/case#O2"/>
+    <ns1:rawContent>{"id": "O2", "kind": "Statement", "location": "LocationX", "object": "VehicleV", "source": "Interview02", "status": "disputed", "time": "10:25", "witness": "WitnessB"}</ns1:rawContent>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview02"/>
+    <ns1:providedBy rdf:resource="https://example.org/case#WitnessB"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O1_0">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O1"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#observedAt"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O2_0">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O2"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#observedAt"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:verificationStatus>disputed</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Record_O4">
+    <rdf:type rdf:resource="https://example.org/case#Statement"/>
+    <ns1:reportsObservation rdf:resource="https://example.org/case#O4"/>
+    <ns1:rawContent>{"id": "O4", "kind": "Statement", "location": "LocationY", "object": "VehicleUnknown", "source": null, "status": "unverified", "time": null, "witness": "WitnessC"}</ns1:rawContent>
+    <ns1:providedBy rdf:resource="https://example.org/case#WitnessC"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O1_1">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O1"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#refersTo"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#VehicleV"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O3_2">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O3"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#reportedTime"/>
+    <ns1:assertionObject>10:10</ns1:assertionObject>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Camera03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#O2">
+    <rdf:type rdf:resource="https://example.org/case#Observation"/>
+    <ns1:associatedWith rdf:resource="https://example.org/case#Incident01"/>
+    <ns1:observedAt rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:refersTo rdf:resource="https://example.org/case#VehicleV"/>
+    <ns1:reportedTime>10:25</ns1:reportedTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O1_2">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O1"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#reportedTime"/>
+    <ns1:assertionObject>10:00</ns1:assertionObject>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#O3">
+    <rdf:type rdf:resource="https://example.org/case#Observation"/>
+    <ns1:associatedWith rdf:resource="https://example.org/case#Incident01"/>
+    <ns1:observedAt rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:refersTo rdf:resource="https://example.org/case#VehicleUnknown"/>
+    <ns1:reportedTime>10:10</ns1:reportedTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Case01">
+    <rdf:type rdf:resource="https://example.org/case#Case"/>
+    <ns1:contains rdf:resource="https://example.org/case#Incident01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Location">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#WitnessB">
+    <rdf:type rdf:resource="https://example.org/case#Witness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O2_2">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O2"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#reportedTime"/>
+    <ns1:assertionObject>10:25</ns1:assertionObject>
+    <ns1:verificationStatus>disputed</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Interview02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O4_1">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O4"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#refersTo"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#VehicleUnknown"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#O4">
+    <rdf:type rdf:resource="https://example.org/case#Observation"/>
+    <ns1:associatedWith rdf:resource="https://example.org/case#Incident01"/>
+    <ns1:observedAt rdf:resource="https://example.org/case#LocationY"/>
+    <ns1:refersTo rdf:resource="https://example.org/case#VehicleUnknown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#assertionObject">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#LocationY">
+    <rdf:type rdf:resource="https://example.org/case#Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Record_O3">
+    <rdf:type rdf:resource="https://example.org/case#EvidenceItem"/>
+    <ns1:reportsObservation rdf:resource="https://example.org/case#O3"/>
+    <ns1:rawContent>{"id": "O3", "kind": "EvidenceItem", "location": "LocationX", "object": "VehicleUnknown", "source": "Camera03", "status": "unverified", "time": "10:10"}</ns1:rawContent>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Camera03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#providedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Case">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Incident">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Assertion_O3_0">
+    <rdf:type rdf:resource="https://example.org/case#Assertion"/>
+    <ns1:assertionSubject rdf:resource="https://example.org/case#O3"/>
+    <ns1:assertionPredicate rdf:resource="https://example.org/case#observedAt"/>
+    <ns1:assertionObject rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:verificationStatus>unverified</ns1:verificationStatus>
+    <ns1:recordedBy>demo-import</ns1:recordedBy>
+    <ns1:entryTime>2026-01-01T00:00:00Z</ns1:entryTime>
+    <ns1:derivedFrom rdf:resource="https://example.org/case#Camera03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#collectedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#VehicleV">
+    <rdf:type rdf:resource="https://example.org/case#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#reportedTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#associatedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#O1">
+    <rdf:type rdf:resource="https://example.org/case#Observation"/>
+    <ns1:associatedWith rdf:resource="https://example.org/case#Incident01"/>
+    <ns1:observedAt rdf:resource="https://example.org/case#LocationX"/>
+    <ns1:refersTo rdf:resource="https://example.org/case#VehicleV"/>
+    <ns1:reportedTime>10:00</ns1:reportedTime>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#LocationX">
+    <rdf:type rdf:resource="https://example.org/case#Location"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#entryTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#derivedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Interview02">
+    <rdf:type rdf:resource="https://example.org/case#Source"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Vehicle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/case#Object"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Statement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#assertionSubject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#WitnessA">
+    <rdf:type rdf:resource="https://example.org/case#Witness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#EvidenceItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#reportsObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#rawContent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#collectedFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Investigator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/case#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#assertionPredicate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Camera03">
+    <rdf:type rdf:resource="https://example.org/case#Source"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#verificationStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#custodyRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Incident01">
+    <rdf:type rdf:resource="https://example.org/case#Incident"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#VehicleUnknown">
+    <rdf:type rdf:resource="https://example.org/case#Vehicle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#observedAt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#recordedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#Interview01">
+    <rdf:type rdf:resource="https://example.org/case#Source"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/case#refersTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+</rdf:RDF>
