@@ -1,0 +1,7 @@
+test_inference (test_graph.Tests.test_inference) ... ok
+test_location (test_graph.Tests.test_location) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
