@@ -1,0 +1,9 @@
+test_normalization (test_bayes.Tests.test_normalization) ... ok
+test_pgmpy (test_bayes.Tests.test_pgmpy) ... skipped 'pgmpy not installed'
+test_posterior (test_bayes.Tests.test_posterior) ... ok
+test_prior (test_bayes.Tests.test_prior) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK (skipped=1)
