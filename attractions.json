@@ -1,0 +1,82 @@
+[
+  {
+    "id": "MuseumA",
+    "category": "Museum",
+    "cost": 150,
+    "duration": 90,
+    "open": 600,
+    "close": 1020,
+    "distance": 3,
+    "access": "supported"
+  },
+  {
+    "id": "FortB",
+    "category": "HeritageSite",
+    "cost": 250,
+    "duration": 120,
+    "open": 540,
+    "close": 1020,
+    "distance": 7,
+    "access": "unknown"
+  },
+  {
+    "id": "MonumentC",
+    "category": "Monument",
+    "cost": 80,
+    "duration": 60,
+    "open": 540,
+    "close": 1080,
+    "distance": 4,
+    "access": "supported"
+  },
+  {
+    "id": "ParkD",
+    "category": "Park",
+    "cost": 50,
+    "duration": 75,
+    "open": 480,
+    "close": 1080,
+    "distance": 2,
+    "access": "supported"
+  },
+  {
+    "id": "GardenE",
+    "category": "Park",
+    "cost": 100,
+    "duration": 90,
+    "open": 540,
+    "close": 1020,
+    "distance": 5,
+    "access": "unsupported"
+  },
+  {
+    "id": "CafeF",
+    "category": "Restaurant",
+    "cost": 300,
+    "duration": 60,
+    "open": 660,
+    "close": 1140,
+    "distance": 3,
+    "access": "supported"
+  },
+  {
+    "id": "MuseumG",
+    "category": "Museum",
+    "cost": null,
+    "duration": 60,
+    "open": 540,
+    "close": 1020,
+    "distance": 4,
+    "access": "supported"
+  },
+  {
+    "id": "GalleryH",
+    "category": "Museum",
+    "cost": 120,
+    "duration": 60,
+    "open": 540,
+    "close": 660,
+    "distance": 6,
+    "access": "supported"
+  }
+]
