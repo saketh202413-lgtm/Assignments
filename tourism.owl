@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:travel="https://example.org/travel#"
+>
+  <rdf:Description rdf:about="https://example.org/travel#MonumentC">
+    <rdf:type rdf:resource="https://example.org/travel#Monument"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1080</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#MuseumA">
+    <rdf:type rdf:resource="https://example.org/travel#Museum"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">600</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1020</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#GardenE">
+    <rdf:type rdf:resource="https://example.org/travel#Park"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1020</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</travel:distance>
+    <travel:accessibilityStatus>unsupported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#distance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Park">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#ParkD">
+    <rdf:type rdf:resource="https://example.org/travel#Park"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">480</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1080</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#GalleryH">
+    <rdf:type rdf:resource="https://example.org/travel#Museum"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">660</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#MuseumG">
+    <rdf:type rdf:resource="https://example.org/travel#Museum"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1020</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#FortB">
+    <rdf:type rdf:resource="https://example.org/travel#HeritageSite"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">540</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1020</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</travel:distance>
+    <travel:accessibilityStatus>unknown</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#nearTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Monument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#CulturalAttraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Accommodation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#offersActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#hasCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Destination">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#CafeF">
+    <rdf:type rdf:resource="https://example.org/travel#Restaurant"/>
+    <travel:locatedIn rdf:resource="https://example.org/travel#DemoCity"/>
+    <travel:estimatedCost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</travel:estimatedCost>
+    <travel:visitDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</travel:visitDuration>
+    <travel:openingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">660</travel:openingTime>
+    <travel:closingTime rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1140</travel:closingTime>
+    <travel:distance rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</travel:distance>
+    <travel:accessibilityStatus>supported</travel:accessibilityStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Activity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Facility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#locatedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#TransportMode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#providesFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#suitableFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Attraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#visitDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Museum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#CulturalAttraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#DemoCity">
+    <rdf:type rdf:resource="https://example.org/travel#Destination"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Itinerary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#accessibilityStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#CulturalAttraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#openingTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#estimatedCost">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#closingTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Restaurant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#AttractionCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#HeritageSite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/travel#CulturalAttraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/travel#Tourist">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
